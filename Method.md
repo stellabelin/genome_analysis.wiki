@@ -1,4 +1,4 @@
 Overview of method.
 
-## Genome Assembly
+### Genome Assembly
 SOAPdenovo
