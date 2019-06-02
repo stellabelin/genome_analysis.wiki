@@ -3,5 +3,5 @@
 3. [Method](https://github.com/stellabelin/genome_analysis/wiki/2.-Method)
 + [<Genome Assembly>](https://github.com/stellabelin/genome_analysis/wiki/Genome-Assembly)
 + [<Genome Assembly>](https://github.com/stellabelin/genome_analysis/wiki/Genome-Assembly)
-[4. Results](https://github.com/stellabelin/genome_analysis/wiki/3.-Results)
-[5. Discussion](https://github.com/stellabelin/genome_analysis/wiki/4.-Discussion)
+4. [Results](https://github.com/stellabelin/genome_analysis/wiki/3.-Results)
+5. [Discussion](https://github.com/stellabelin/genome_analysis/wiki/4.-Discussion)
