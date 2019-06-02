@@ -1,0 +1,2 @@
+# Aim
+To characterize transcriptomic and epigenomic factors to the development of bat wings. Since bats are the only mammals with the ability to fly, studying epigenetic factors could be interesting to be able to find out the factors for that.
