@@ -15,6 +15,5 @@
 * [3. Results](https://github.com/stellabelin/genome_analysis/wiki/3.-Results)
    * [3.1. Quality Control](https://github.com/stellabelin/genome_analysis/wiki/3.-Results#31-quality-control)
    * [3.2. Assembly Quality](https://github.com/stellabelin/genome_analysis/wiki/3.-Results#32-assembly-quality)
-   * [3.3. Genome Annotation](https://github.com/stellabelin/genome_analysis/wiki/3.-Results#33-genome-annotation)
-   * [3.4. Differential Expression](https://github.com/stellabelin/genome_analysis/wiki/3.-Results#34-differential-expression)
+   * [3.3. Differential Expression](https://github.com/stellabelin/genome_analysis/wiki/3.-Results#33-differential-expression)
 * [4. Discussion](https://github.com/stellabelin/genome_analysis/wiki/4.-Discussion)
