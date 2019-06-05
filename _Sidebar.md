@@ -19,3 +19,4 @@
    * [4.1. Biological Interpretation](https://github.com/stellabelin/genome_analysis/wiki/4.-Discussion#41-biological-interpretation)
    * [4.2. Evaluation of Results](https://github.com/stellabelin/genome_analysis/wiki/4.-Discussion#42-evaluation-of-results)
    * [4.3. Possible Improvements](https://github.com/stellabelin/genome_analysis/wiki/4.-Discussion#43-possible-improvements)
+   * [4.4. Final Conclusions](https://github.com/stellabelin/genome_analysis/wiki/4.-Discussion#44-final-conclusions)
